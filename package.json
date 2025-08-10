@@ -1,0 +1,11 @@
+{
+  "name": "ulrich",
+  "version": "1.0.0",
+  "description": "\"we need love\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "ulrichkillian",
+  "license": "ISC"
+}
